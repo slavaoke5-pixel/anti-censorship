@@ -1,5 +1,8 @@
-{ "tracks": [
-  { "id": "6000000123456789", "title": "Название", "artists": "Исполнитель",
-    "durationMs": 180000, "file": "tracks/song.mp3", "virtual": true },
-  { "id": "25319594", "file": "tracks/25319594.mp3" }
-] }
+{
+ "tracks": [
+  {
+   "file": "tracks/112047069.mp3",
+   "id": "112047069"
+  }
+ ]
+}
